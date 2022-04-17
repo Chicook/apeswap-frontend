@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "analyze": "source-map-explorer 'build/static/js/*.js'",
-    "start": "react-scripts start",
-    "build": "CI=false react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && CI=false react-scripts build",
     "test": "jest",
     "eject": "react-scripts eject",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
@@ -31,8 +31,8 @@
   "dependencies": {
     "@ape.swap/uikit": "^1.0.1",
     "@apeswapfinance/sdk": "^2.0.0-alpha.14",
-    "@apeswapfinance/uikit": "^0.11.2-1.4",
     "@apeswapfinance/token-lists": "1.0.259",
+    "@apeswapfinance/uikit": "0.11.2-1.6",
     "@binance-chain/bsc-connector": "^1.0.0",
     "@crowdin/crowdin-api-client": "^1.10.1",
     "@emotion/styled": "^11.8.1",
