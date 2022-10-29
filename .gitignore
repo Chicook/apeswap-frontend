@@ -22,7 +22,6 @@
 
 # local env files
 *.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -33,8 +32,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # vs code
-.vscode/launch.json
-.vscode/settings.json
 
 yalc*
 yalc.lock*
@@ -46,3 +43,4 @@ src/config/abi/types
 
 # yalc folder
 .yalc
+config.bat
