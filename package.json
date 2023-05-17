@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "analyze": "source-map-explorer 'build/static/js/*.js'",
-    "start": "react-scripts start",
-    "build": "CI=false react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && CI=false react-scripts build",
     "test": "jest",
     "eject": "react-scripts eject",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
@@ -31,7 +31,7 @@
   "dependencies": {
     "@ape.swap/apeswap-lists": "1.1.66",
     "@ape.swap/sdk": "4.4.0",
-    "@ape.swap/token-lists": "1.0.40",
+    "@ape.swap/token-lists": "1.0.41",
     "@ape.swap/uikit": "1.3.59",
     "@apeswapfinance/uikit": "0.11.3",
     "@autonomylabs/limit-stop-orders": "0.0.11",
